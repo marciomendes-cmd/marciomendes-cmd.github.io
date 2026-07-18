@@ -1,0 +1,67 @@
+{
+  "entries": [
+    {
+      "id": 1,
+      "name": "Qualys Certified Vulnerability Management Specialist",
+      "issuer": "Qualys",
+      "year": "2023",
+      "category": "vulnerability",
+      "description": "Expert-level certification in Qualys VMDR platform for enterprise vulnerability management, risk-based prioritization, and asset management.",
+      "verified": true
+    },
+    {
+      "id": 2,
+      "name": "Tenable Vulnerability Management Specialist",
+      "issuer": "Tenable",
+      "year": "2023",
+      "category": "vulnerability",
+      "description": "Specialist certification in Tenable.io and Tenable.sc for comprehensive vulnerability management across enterprise environments.",
+      "verified": true
+    },
+    {
+      "id": 3,
+      "name": "FAIR™ Executive Communication & Governance",
+      "issuer": "FAIR Institute",
+      "year": "2024",
+      "category": "risk",
+      "description": "Advanced certification in Factor Analysis of Information Risk (FAIR) for quantitative risk assessment, executive communication, and governance.",
+      "verified": true
+    },
+    {
+      "id": 4,
+      "name": "Cisco Ethical Hacker",
+      "issuer": "Cisco",
+      "year": "2023",
+      "category": "offensive",
+      "description": "Certification in ethical hacking methodologies, penetration testing, and vulnerability assessment.",
+      "verified": true
+    },
+    {
+      "id": 5,
+      "name": "AttackIQ - Uniting Threat and Risk Management",
+      "issuer": "AttackIQ",
+      "year": "2024",
+      "category": "offensive",
+      "description": "Purple team approach integrating NIST and MITRE ATT&CK frameworks for threat-informed defense.",
+      "verified": true
+    },
+    {
+      "id": 6,
+      "name": "API Penetration Testing",
+      "issuer": "Security Certification",
+      "year": "2024",
+      "category": "offensive",
+      "description": "Specialized training in API security testing, OWASP API Top 10, and REST/GraphQL vulnerability assessment.",
+      "verified": true
+    },
+    {
+      "id": 7,
+      "name": "S-1300: Introduction to Continuity of Operations",
+      "issuer": "FEMA",
+      "year": "2023",
+      "category": "compliance",
+      "description": "Federal Emergency Management Agency certification for business continuity and disaster recovery planning.",
+      "verified": true
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "name": "MARCIO MENDES",
+  "title": "VULNERABILITY MANAGEMENT",
+  "subtitle": "Vulnerability Management Specialist & Risk Strategist",
+  "description": "Specialized in Exposure Management (CTEM), Qualys VMDR, and Risk Quantification (FAIR™)",
+  "email": "marciomendes.ads@gmail.com",
+  "phone": "+5513981140337",
+  "whatsapp": "5513981140337",
+  "location": "São Paulo, Brazil (Remote Ready)",
+  "linkedinUrl": "https://www.linkedin.com/in/this-marcio-qualys-vmdr/",
+  "cvPath": "/cv-marcio-mendes.pdf",
+  "cvDownloadName": "Marcio_Mendes_Vulnerability_Management_Analyst.pdf",
+  "bootLines": [
+    ">>> INITIALIZING SECURITY PROTOCOLS...",
+    ">>> LOADING QUALYS VMDR MODULES...",
+    ">>> CONNECTING TO TENABLE.IO...",
+    ">>> VULNERABILITY DATABASE SYNCED.",
+    ">>> ACCESS GRANTED. WELCOME, OPERATOR."
+  ],
+  "stats": [
+    {
+      "value": "7+",
+      "label": "YEARS EXP",
+      "color": "#00ff41"
+    },
+    {
+      "value": "10K+",
+      "label": "ASSETS SCANNED",
+      "color": "#00ffff"
+    },
+    {
+      "value": "15+",
+      "label": "CERTIFICATIONS",
+      "color": "#ff00ff"
+    },
+    {
+      "value": "5+",
+      "label": "PUBLICATIONS",
+      "color": "#ffff00"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "entries": [
+    {
+      "id": 1,
+      "degree": "Postgraduate Certificate in Information Security",
+      "institution": "ITA - Instituto Tecnológico de Aeronáutica",
+      "location": "São Paulo, SP",
+      "period": "03/2008 – 12/2011",
+      "description": "Top-tier Engineering & Aeronautics Institute in Brazil. Advanced studies in information security, risk management, and cybersecurity frameworks.",
+      "highlights": [
+        "Advanced Information Security",
+        "Risk Management & Governance",
+        "Cryptography & Network Security",
+        "Security Architecture"
+      ]
+    },
+    {
+      "id": 2,
+      "degree": "Computer Network Management",
+      "institution": "UNIP - Universidade Paulista",
+      "location": "Santos, SP",
+      "period": "01/2004 – 12/2007",
+      "description": "Comprehensive degree in computer network administration, infrastructure management, and systems security.",
+      "highlights": [
+        "Network Infrastructure",
+        "Systems Administration",
+        "Database Management",
+        "Security Fundamentals"
+      ]
+    }
+  ]
+}

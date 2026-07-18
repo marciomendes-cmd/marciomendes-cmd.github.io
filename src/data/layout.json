@@ -1,0 +1,52 @@
+{
+  "sections": [
+    {
+      "id": "hero",
+      "label": "Hero",
+      "visible": true,
+      "order": 0
+    },
+    {
+      "id": "skills",
+      "label": "Skills",
+      "visible": true,
+      "order": 1
+    },
+    {
+      "id": "experience",
+      "label": "Experience",
+      "visible": true,
+      "order": 2
+    },
+    {
+      "id": "certifications",
+      "label": "Certifications",
+      "visible": true,
+      "order": 3
+    },
+    {
+      "id": "education",
+      "label": "Education",
+      "visible": true,
+      "order": 4
+    },
+    {
+      "id": "articles",
+      "label": "Articles",
+      "visible": true,
+      "order": 5
+    },
+    {
+      "id": "contact",
+      "label": "Contact",
+      "visible": true,
+      "order": 6
+    },
+    {
+      "id": "footer",
+      "label": "Footer",
+      "visible": true,
+      "order": 7
+    }
+  ]
+}

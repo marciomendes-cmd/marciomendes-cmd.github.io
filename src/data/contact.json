@@ -1,0 +1,229 @@
+{
+  "email": "marciomendes.ads@gmail.com",
+  "phone": "+5513981140337",
+  "whatsapp": "5513981140337",
+  "location": "São Paulo, Brazil",
+  "linkedinUrl": "https://www.linkedin.com/in/this-marcio-qualys-vmdr/",
+  "linkedinHandle": "/in/this-marcio-qualys-vmdr/",
+  "cvPath": "/cv-marcio-mendes.pdf",
+  "cvDownloadName": "Marcio_Mendes_Vulnerability_Management_Analyst.pdf",
+  "statusMessage": "Remote Ready | Available for opportunities",
+  "terminalCommands": {
+    "help": {
+      "output": [
+        "╔══════════════════════════════════════════════════════════════╗",
+        "║                    AVAILABLE COMMANDS                         ║",
+        "╠══════════════════════════════════════════════════════════════╣",
+        "║  help          - Show this command list                      ║",
+        "║  about         - About Marcio Mendes                         ║",
+        "║  contact       - Contact information                         ║",
+        "║  skills        - List technical skills                       ║",
+        "║  experience    - Show work experience                        ║",
+        "║  certs         - List certifications                       ║",
+        "║  articles      - Show published articles                     ║",
+        "║  download      - Download CV (PDF)                           ║",
+        "║  linkedin      - Open LinkedIn profile                       ║",
+        "║  whatsapp      - Contact via WhatsApp                        ║",
+        "║  email         - Send email                                  ║",
+        "║  clear         - Clear terminal                              ║",
+        "║  status        - System status                               ║",
+        "╚══════════════════════════════════════════════════════════════╝"
+      ],
+      "type": "info"
+    },
+    "about": {
+      "output": [
+        "╔══════════════════════════════════════════════════════════════╗",
+        "║              MARCIO MENDES - SECURITY PROFILE                ║",
+        "╠══════════════════════════════════════════════════════════════╣",
+        "║  Role:        Vulnerability Management Analyst               ║",
+        "║  Focus:       Security Operations (Qualys & Tenable)         ║",
+        "║  Location:    São Paulo, Brazil (Remote Ready)               ║",
+        "║  Experience:  7+ years in cybersecurity                      ║",
+        "║  Education:   ITA - Postgraduate in InfoSec                  ║",
+        "║                                                              ║",
+        "║  Specializations:                                            ║",
+        "║    • Risk-Based Vulnerability Prioritization                 ║",
+        "║    • CVE/CVSS Analysis & Remediation                         ║",
+        "║    • Threat-Informed Defense (MITRE ATT&CK)                  ║",
+        "║    • Enterprise Security Operations                          ║",
+        "╚══════════════════════════════════════════════════════════════╝"
+      ],
+      "type": "success"
+    },
+    "contact": {
+      "output": [
+        "╔══════════════════════════════════════════════════════════════╗",
+        "║                      CONTACT DETAILS                          ║",
+        "╠══════════════════════════════════════════════════════════════╣",
+        "║  📧 Email:     marciomendes.ads@gmail.com                    ║",
+        "║  📱 Phone:     +55 13 98140337                               ║",
+        "║  💬 WhatsApp:  +55 13 98140337                               ║",
+        "║  📍 Location:  São Paulo, Brazil                             ║",
+        "║  💼 LinkedIn:  linkedin.com/in/this-marcio-qualys-vmdr/      ║",
+        "║  📄 CV:        Download at /cv-marcio-mendes.pdf             ║",
+        "║  🌐 Status:    Remote Ready | Available for opportunities    ║",
+        "╚══════════════════════════════════════════════════════════════╝"
+      ],
+      "type": "success"
+    },
+    "skills": {
+      "output": [
+        ">>> LOADING SKILL MATRIX...",
+        "",
+        "VULNERABILITY MANAGEMENT:",
+        "  ▸ Qualys VMDR          [██████████] 95%",
+        "  ▸ Tenable.io/sc        [█████████░] 90%",
+        "  ▸ Risk Prioritization  [█████████░] 92%",
+        "",
+        "OFFENSIVE SECURITY:",
+        "  ▸ Penetration Testing  [████████░░] 82%",
+        "  ▸ MITRE ATT&CK         [█████████░] 88%",
+        "  ▸ Burp Suite           [███████░░░] 78%",
+        "",
+        "RISK & COMPLIANCE:",
+        "  ▸ FAIR/CRQ             [████████░░] 80%",
+        "  ▸ ISO 27001            [█████████░] 88%",
+        "  ▸ NIST Framework       [█████████░] 85%"
+      ],
+      "type": "success"
+    },
+    "experience": {
+      "output": [
+        ">>> LOADING CAREER LOG...",
+        "",
+        "[CURRENT] ISH Tecnologia (12/2023 - 12/2025)",
+        "  → Vulnerability Management Analyst",
+        "  → Qualys VMDR & Tenable.io specialist",
+        "",
+        "[PREVIOUS] Metamorfose 9 (08/2018 - 12/2023)",
+        "  → Lead System Administrator",
+        "  → AWS | Windows Server | ISO 27001",
+        "",
+        "[PREVIOUS] Linkfort Telecom (01/2017 - 06/2017)",
+        "  → Network Administrator",
+        "",
+        "[PREVIOUS] Morada da Praia (09/2007 - 06/2009)",
+        "  → Network Administrator | Nessus pioneer",
+        "",
+        ">>> Total: 7+ years in cybersecurity"
+      ],
+      "type": "success"
+    },
+    "certs": {
+      "output": [
+        ">>> LOADING CERTIFICATIONS...",
+        "",
+        "VULNERABILITY MANAGEMENT:",
+        "  ✓ Qualys Certified Vulnerability Management Specialist",
+        "  ✓ Tenable Vulnerability Management Specialist",
+        "",
+        "OFFENSIVE SECURITY:",
+        "  ✓ Cisco Ethical Hacker",
+        "  ✓ AttackIQ - Threat & Risk Management",
+        "  ✓ API Penetration Testing",
+        "",
+        "RISK & COMPLIANCE:",
+        "  ✓ FAIR™ Executive Communication & Governance",
+        "  ✓ FEMA S-1300: Continuity of Operations",
+        "",
+        ">>> Total: 7 industry-recognized certifications"
+      ],
+      "type": "success"
+    },
+    "articles": {
+      "output": [
+        ">>> LOADING PUBLISHED ARTICLES...",
+        "",
+        "PEERSPOT REVIEWS:",
+        "  ▸ Asset Intelligence Transformed Risk Visibility",
+        "  ▸ Unified Risk-Based Patching Reduces Vulnerabilities",
+        "",
+        "CASE STUDIES:",
+        "  ▸ How I Prioritize Beyond CVSS Using Threat Intelligence",
+        "",
+        "BUG BOUNTY:",
+        "  ▸ API Authorization Bypass Report",
+        "",
+        "WRITE-UPS:",
+        "  ▸ Reducing MTTR: Automation in Vulnerability Management",
+        "",
+        ">>> Visit the Articles section for full content"
+      ],
+      "type": "success"
+    },
+    "download": {
+      "output": [
+        ">>> INITIATING DOWNLOAD...",
+        "",
+        "📄 Marcio_Mendes_Vulnerability_Management_Analyst.pdf",
+        "",
+        ">>> File: cv-marcio-mendes.pdf",
+        ">>> Size: ~2.4 MB",
+        ">>> Format: PDF",
+        "",
+        ">>> Click the DOWNLOAD CV button below or visit:",
+        ">>> /cv-marcio-mendes.pdf"
+      ],
+      "type": "info"
+    },
+    "linkedin": {
+      "output": [
+        ">>> OPENING LINKEDIN PROFILE...",
+        "",
+        "🔗 https://www.linkedin.com/in/this-marcio-qualys-vmdr/",
+        "",
+        ">>> Connect with me on LinkedIn!"
+      ],
+      "type": "info"
+    },
+    "whatsapp": {
+      "output": [
+        ">>> OPENING WHATSAPP...",
+        "",
+        "💬 https://wa.me/5513981140337",
+        "",
+        ">>> Feel free to reach out on WhatsApp!",
+        ">>> Available for quick responses during business hours"
+      ],
+      "type": "info"
+    },
+    "email": {
+      "output": [
+        ">>> EMAIL CONTACT...",
+        "",
+        "📧 marciomendes.ads@gmail.com",
+        "",
+        ">>> Feel free to reach out for:",
+        "    • Vulnerability Management opportunities",
+        "    • Security Operations consulting",
+        "    • Qualys/Tenable implementation",
+        "",
+        ">>> Response time: Usually within 24 hours"
+      ],
+      "type": "info"
+    },
+    "status": {
+      "output": [
+        "╔══════════════════════════════════════════════════════════════╗",
+        "║                    SYSTEM STATUS                              ║",
+        "╠══════════════════════════════════════════════════════════════╣",
+        "║  STATUS:       🟢 AVAILABLE FOR OPPORTUNITIES                ║",
+        "║  LOCATION:     São Paulo, Brazil (Remote Ready)              ║",
+        "║  CLEARANCE:    Ready to start immediately                    ║",
+        "║  PREFERENCES:  Remote / Hybrid positions                     ║",
+        "║  FOCUS:        Vulnerability Management & Security Ops       ║",
+        "║                                                              ║",
+        "║  ████████████████████████████████████████ 100% READY        ║",
+        "╚══════════════════════════════════════════════════════════════╝"
+      ],
+      "type": "success"
+    },
+    "clear": {
+      "output": [
+        ">>> TERMINAL CLEARED"
+      ],
+      "type": "info"
+    }
+  }
+}

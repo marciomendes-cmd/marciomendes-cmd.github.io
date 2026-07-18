@@ -1,0 +1,64 @@
+{
+  "categories": [
+    {
+      "id": "vuln-mgmt",
+      "name": "VULNERABILITY MANAGEMENT",
+      "icon": "🔍",
+      "color": "green",
+      "skills": [
+        { "id": "s1", "name": "Qualys VMDR", "level": 95 },
+        { "id": "s2", "name": "Tenable.io/sc", "level": 90 },
+        { "id": "s3", "name": "Risk-Based Prioritization", "level": 92 },
+        { "id": "s4", "name": "CVE/CVSS Analysis", "level": 88 },
+        { "id": "s5", "name": "Patch Management", "level": 85 }
+      ]
+    },
+    {
+      "id": "offensive",
+      "name": "OFFENSIVE SECURITY",
+      "icon": "⚔️",
+      "color": "cyan",
+      "skills": [
+        { "id": "s6",  "name": "Web/Infra Pentesting", "level": 82 },
+        { "id": "s7",  "name": "MITRE ATT&CK Framework", "level": 88 },
+        { "id": "s8",  "name": "Burp Suite", "level": 78 },
+        { "id": "s9",  "name": "Purple Team Approach", "level": 85 },
+        { "id": "s10", "name": "API Penetration Testing", "level": 75 }
+      ]
+    },
+    {
+      "id": "risk",
+      "name": "RISK & COMPLIANCE",
+      "icon": "🛡️",
+      "color": "purple",
+      "skills": [
+        { "id": "s11", "name": "FAIR™ / CRQ", "level": 80 },
+        { "id": "s12", "name": "NIST Framework", "level": 85 },
+        { "id": "s13", "name": "ISO 27001", "level": 88 },
+        { "id": "s14", "name": "PCI-DSS", "level": 75 },
+        { "id": "s15", "name": "Threat-Informed Defense", "level": 82 }
+      ]
+    },
+    {
+      "id": "infra",
+      "name": "INFRASTRUCTURE",
+      "icon": "⚙️",
+      "color": "yellow",
+      "skills": [
+        { "id": "s16", "name": "AWS Cloud Security", "level": 80 },
+        { "id": "s17", "name": "Windows Server / AD", "level": 85 },
+        { "id": "s18", "name": "Network Security", "level": 88 },
+        { "id": "s19", "name": "Firewall/VPN Config", "level": 82 },
+        { "id": "s20", "name": "SIEM Tools", "level": 78 }
+      ]
+    }
+  ],
+  "tools": [
+    "Qualys Cloud Platform", "Tenable.io", "Nessus", "Burp Suite",
+    "Wordfence", "AWS", "MITRE ATT&CK", "SIEM", "Nmap", "Wireshark"
+  ],
+  "languages": [
+    { "id": "l1", "name": "PORTUGUESE", "level": "Native", "flag": "🇧🇷", "color": "yellow" },
+    { "id": "l2", "name": "ENGLISH", "level": "Professional (Written & Technical)", "flag": "🇺🇸", "color": "cyan" }
+  ]
+}

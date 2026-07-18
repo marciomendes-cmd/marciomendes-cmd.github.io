@@ -1,0 +1,37 @@
+{
+  "brandName": "MARCIO_MENDES",
+  "brandPrefix": "⚡",
+  "statusText": "AVAILABLE",
+  "items": [
+    {
+      "id": "nav-1",
+      "label": "SKILLS",
+      "href": "#skills"
+    },
+    {
+      "id": "nav-2",
+      "label": "EXPERIENCE",
+      "href": "#experience"
+    },
+    {
+      "id": "nav-3",
+      "label": "CERTS",
+      "href": "#certifications"
+    },
+    {
+      "id": "nav-4",
+      "label": "ARTICLES",
+      "href": "#articles"
+    },
+    {
+      "id": "nav-5",
+      "label": "CONTACT",
+      "href": "#contact"
+    },
+    {
+      "id": "nav-1775617983016",
+      "label": "FEATURED BY INDUSTRY LEADS",
+      "href": "#featured_publications"
+    }
+  ]
+}
