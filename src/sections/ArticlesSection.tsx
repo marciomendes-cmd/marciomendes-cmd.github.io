@@ -68,7 +68,7 @@ const ArticlesSection = () => {
                     }}
                   >
                     {typeLabels[article.type]}
-                  </span>
+                  </span>{' '}
                   <span className="text-[#00ff41]/50 text-sm">{article.date}</span>
                 </div>
                 <h4 className="text-lg font-bold text-[#00ff41] mb-2">{article.title}</h4>
@@ -144,7 +144,7 @@ const ArticlesSection = () => {
                   style={{ color: typeColors[article.type] }}
                 >
                   {typeLabels[article.type]}
-                </span>
+                </span>{' '}
                 <span className="text-[#00ff41]/40 text-xs">{article.date}</span>
               </div>
               <h4 className="text-sm font-bold text-[#00ff41] mb-2 line-clamp-2">{article.title}</h4>
@@ -179,7 +179,7 @@ const ArticlesSection = () => {
                       }}
                     >
                       {typeLabels[selectedArticle.type]}
-                    </span>
+                    </span>{' '}
                     <span className="text-[#00ff41]/50 text-sm">{selectedArticle.date}</span>
                   </div>
                   <h3 className="text-xl font-bold text-[#00ff41]">{selectedArticle.title}</h3>

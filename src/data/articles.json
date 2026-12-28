@@ -175,11 +175,13 @@
         "I submitted `CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:L` (10.0), with the honest note that step 1 needs a free Clarity account, so a conservative `PR:L` reads 9.8, and the most conservative path (`PR:L` + `C:L`) still lands at 9.1 — Critical under every scoring path. Root causes: CWE-346 (origin validation error), CWE-862 (missing authorization), CWE-639 (cross-tenant data exposure). It mapped to Critical under three rows of Microsoft's own online-services bug bar: improper access control, authentication issues, and improper input validation. MSRC's verdict: Critical, Elevation of Privilege — tracked as CVE-2026-113824.",
         "## 7. Timeline & outcome",
         "- Discovery → documented submission: ~1.5 days\n- Submitted: 29 Aug 2026 — VULN-217607, Case 141915. All testing used an isolated lab WordPress store and synthetic test data against the live service endpoint (no mocked APIs; no third-party store ever named, targeted or accessed).\n- Resolved: October 2026 — fixed server-side by Microsoft; requires no customer action to resolve.\n- CVE assigned: 29 Oct 2026 — CVE-2026-113824 (advisory published 19 Nov 2026)\n- Outcome: Critical / Elevation of Privilege — US$5,000 bounty\n- Disclosure: coordinated; held until Microsoft confirmed resolution and reviewed this draft",
+        "### Official references",
+        "- [MSRC Advisory — CVE-2026-113824](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-113824)\n- [ENISA EUVD — EUVD-2026-133459](https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-133459)\n- [GitHub Advisory — GHSA-vphq-fv8x-4qvf](https://github.com/advisories/GHSA-vphq-fv8x-4qvf)",
+        "Note: automated PoC bots published speculative scripts after the CVE went live; this is the sole verified write-up from the credited researcher.",
         "## 8. Takeaways for builders",
         "- Ownership belongs at mint time, not display time. An endpoint that mints an artifact scoped to a resource must prove the caller controls that resource first.\n- Verify credential provenance in OAuth-style callbacks. Binding keys to a party you never confirmed owns them is the multi-tenant door left open.\n- Every WordPress `init` handler is internet-facing until proven otherwise. No nonce, no capability check, no state = anonymous execution. And never overwrite a live credential silently — email the admin on any credential change.\n- A beta waitlist is not an access control. If the server honors calls from waitlisted accounts, the gate is cosmetic.\n- Watch updates, not just plugins. The surface that mattered here didn't exist one release earlier.",
         "---",
-        "*Research by Marcio Mendes (KernelRX), Overtech Security. Reported under Microsoft's Coordinated Vulnerability Disclosure; Microsoft Clarity analytics tag collection (`clarity_project_id`) is unaffected by this issue. Thanks to MSRC for the handling and the bounty.*",
-        "Thank you again for the collaboration!  \nBest regards,  \nMarcio Mendes"
+        "*Research by Marcio Mendes (KernelRX), Overtech Security. Reported under Microsoft's Coordinated Vulnerability Disclosure; Microsoft Clarity analytics tag collection (`clarity_project_id`) is unaffected by this issue. Thanks to MSRC for the handling and the bounty.*"
       ],
       "link": "/artigos/cve-microsoft-clarity-brand-agent/index.html",
       "linkLabel": "READ FULL ARTICLE",
@@ -193,6 +195,45 @@
         "MSRC"
       ],
       "featured": true,
+      "draft": false
+    },
+    {
+      "id": "cve-microsoft-clarity-brand-agent-pt",
+      "title": "CVE-2026-113824: Estudo executivo — Microsoft Clarity Brand Agent",
+      "type": "bugbounty",
+      "excerpt": "Estudo de caso executivo sobre o hijacking do Microsoft Clarity Brand Agent, risco de negócio, governança multi-tenant e 200 mil lojas WooCommerce.",
+      "content": [
+        "## Resumo executivo",
+        "Uma atualização do plugin Microsoft Clarity para WordPress, com mais de 200 mil instalações ativas, introduziu um fluxo de onboarding do Brand Agent para WooCommerce. Falhas encadeadas nesse fluxo permitiram que um atacante, com um token provisionado e uma única requisição GET anônima, vinculasse a integração de uma loja vulnerável ao próprio tenant do atacante.",
+        "O resultado foi o hijacking de sessões de chat de visitantes em uma conta controlada pelo atacante, sem login da vítima, sem clique e sem aviso ao administrador. O defeito de raiz estava no serviço online da Clarity; o plugin WordPress foi o vetor que permitiu que uma requisição anônima dirigisse esse serviço. A Microsoft resolveu o problema server-side em outubro de 2026 e o MSRC classificou o caso como Critical / Elevation of Privilege, com bounty de US$ 5.000.",
+        "## Por que isso importa para o negócio",
+        "O impacto não se limita a uma sessão de chat. A integração pode envolver pedidos, carrinhos, checkout e dados de clientes, dependendo do fluxo de publicação do Brand Agent. Para uma loja, o risco envolve confiança do cliente, exposição de dados e governança de provedores.",
+        "O ponto mais importante é a limitação honesta do caso: o atacante não assinava diretamente a chamada final que cria os webhooks. Na produção, essa chamada vem do backend assinado da Microsoft quando o atacante clica em “publish”. A prova de conceito simulou esse papel com o secret do laboratório e deixou a limitação explícita, em vez de apresentar uma exfiltração de PII que não foi demonstrada de forma direta.",
+        "## Governança multi-tenant",
+        "O erro central foi emitir um token para uma loja sem provar controle dessa loja. Em arquiteturas multi-tenant, a propriedade precisa ser validada no momento da emissão do artefato, não apenas na interface.",
+        "Também são necessárias verificações nos callbacks de credenciais: nonce, capability check, OAuth state, confirmação de que o fluxo foi iniciado e recusa de sobrescrita silenciosa de um secret legítimo. Todo handler de `init` no WordPress está exposto à internet até que se prove o contrário.",
+        "## Cadeia resumida",
+        "1. O endpoint de onboarding emite um token para qualquer `storeUrl`.\n2. O atacante provisiona o token na própria conta e aponta para a loja vítima.\n3. Um GET anônimo aciona o callback do plugin da vítima.\n4. O plugin busca o secret e o associa ao tenant do atacante.\n5. Visitantes anônimos recebem sessões de chat vinculadas ao tenant do atacante.",
+        "## Recomendações executivas",
+        "- Exigir prova de propriedade da loja antes de emitir tokens.\n- Validar procedência e estado das credenciais em callbacks OAuth.\n- Notificar administradores em qualquer troca de credencial.\n- Tratar waitlist beta como schedule de lançamento, não como controle de acesso.\n- Monitorar updates de plugins maduros: a superfície nova frequentemente aparece em releases recentes.",
+        "## Referências",
+        "- [Versão técnica completa em inglês](https://marciomendes-cmd.github.io/artigos/cve-microsoft-clarity-brand-agent/)\n- [MSRC Advisory — CVE-2026-113824](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-113824)\n- [ENISA EUVD — EUVD-2026-133459](https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-133459)\n- [GitHub Advisory — GHSA-vphq-fv8x-4qvf](https://github.com/advisories/GHSA-vphq-fv8x-4qvf)",
+        "Note: automated PoC bots published speculative scripts after the CVE went live; this is the sole verified write-up from the credited researcher.",
+        "---",
+        "*Pesquisa por Marcio Mendes (KernelRX), Overtech Security. Divulgação coordenada sob o Microsoft Coordinated Vulnerability Disclosure.*"
+      ],
+      "link": "/artigos/cve-microsoft-clarity-brand-agent-pt/index.html",
+      "linkLabel": "LEIA A VERSÃO EXECUTIVA EM PT-BR",
+      "date": "2026",
+      "tags": [
+        "CVE-2026-113824",
+        "EUVD-2026-133459",
+        "GHSA-vphq-fv8x-4qvf",
+        "Microsoft Clarity",
+        "WooCommerce",
+        "Governança Multi-Tenant"
+      ],
+      "featured": false,
       "draft": false
     }
   ]
