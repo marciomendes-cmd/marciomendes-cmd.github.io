@@ -31,7 +31,7 @@ export default function ArticlesPage() {
     const newId = `article-${Date.now()}`;
     setArticles(prev => [...prev, {
       id: newId, title: '', type: 'writeup', excerpt: '',
-      content: [], date: new Date().getFullYear().toString(), tags: [], featured: false,
+      content: [], date: new Date().getFullYear().toString(), tags: [], featured: false, draft: true,
     }]);
     setExpanded(newId);
   }
@@ -61,6 +61,7 @@ export default function ArticlesPage() {
               <div>
                 <div className="flex items-center gap-2">
                   {article.featured && <Star className="w-3.5 h-3.5 text-yellow-400 flex-shrink-0" />}
+                  {article.draft && <span className="px-2 py-0.5 text-xs border border-yellow-500 text-yellow-400">DRAFT</span>}
                   <p className="text-white font-medium text-sm">{article.title || '(untitled)'}</p>
                 </div>
                 <p className="text-gray-500 text-xs mt-0.5">{article.type} · {article.date}</p>
@@ -103,6 +104,15 @@ export default function ArticlesPage() {
                 <label className="flex items-center gap-2 cursor-pointer">
                   <input
                     type="checkbox"
+                    checked={article.draft ?? false}
+                    onChange={e => update(article.id, 'draft', e.target.checked)}
+                    className="w-4 h-4 accent-yellow-500"
+                  />
+                  <span className="text-sm text-gray-300">Draft (hidden from public portfolio)</span>
+                </label>
+                <label className="flex items-center gap-2 cursor-pointer">
+                  <input
+                    type="checkbox"
                     checked={article.featured}
                     onChange={e => update(article.id, 'featured', e.target.checked)}
                     className="w-4 h-4 accent-yellow-500"
@@ -111,7 +121,7 @@ export default function ArticlesPage() {
                 </label>
                 <TagsEditor label="Tags" tags={article.tags} onChange={v => update(article.id, 'tags', v)} />
                 <ListItemEditor
-                  label="Content (one paragraph per item)"
+                  label="Content (Markdown supported; one block per item)"
                   items={article.content}
                   onChange={v => update(article.id, 'content', v)}
                   placeholder="Write paragraph..."

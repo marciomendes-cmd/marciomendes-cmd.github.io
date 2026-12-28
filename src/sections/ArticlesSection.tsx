@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import TerminalWindow from '../components/TerminalWindow';
+import MarkdownContent from '../components/MarkdownContent';
 import { usePortfolioData } from '../context/PortfolioDataContext';
 import { getFeaturedArticles, getAllTags, typeLabels, typeColors, getLinkLabel } from '../utils/articles';
 import { trackClick } from '../utils/analytics';
@@ -7,7 +8,7 @@ import type { Article } from '../types/portfolio';
 
 const ArticlesSection = () => {
   const { data } = usePortfolioData();
-  const articles = data.articles.articles;
+  const articles = data.articles.articles.filter(article => !article.draft);
 
   const [selectedArticle, setSelectedArticle] = useState<Article | null>(null);
   const [filter, setFilter] = useState<string>('ALL');
@@ -194,13 +195,9 @@ const ArticlesSection = () => {
                 ))}
               </div>
 
-              {/* Content */}
-              <div className="border-t border-[#00ff41]/30 pt-4 space-y-4">
-                {selectedArticle.content.map((paragraph, index) => (
-                  <p key={index} className="text-[#00ff41]/80 leading-relaxed">
-                    {paragraph}
-                  </p>
-                ))}
+              {/* Content — Markdown is rendered with the portfolio terminal theme. */}
+              <div className="border-t border-[#00ff41]/30 pt-4">
+                <MarkdownContent content={selectedArticle.content} />
               </div>
 
               {/* External Link */}

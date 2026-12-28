@@ -121,6 +121,7 @@ export interface Article {
   date: string;
   tags: string[];
   featured: boolean;
+  draft?: boolean;
 }
 
 export interface ArticlesData {

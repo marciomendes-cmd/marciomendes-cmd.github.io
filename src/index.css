@@ -428,3 +428,86 @@ body {
     @apply bg-background text-foreground;
   }
 }
+
+/* Markdown articles — keep the terminal/neon visual language. */
+.markdown-content {
+  color: rgba(0, 255, 65, 0.82);
+  font-family: inherit;
+}
+.markdown-content h1,
+.markdown-content h2,
+.markdown-content h3,
+.markdown-content h4 {
+  font-weight: 700;
+  line-height: 1.3;
+}
+.markdown-content h1 {
+  margin: 1.5rem 0 1rem;
+  color: var(--matrix-green);
+  font-size: 1.5rem;
+  text-shadow: 0 0 10px rgba(0, 255, 65, 0.35);
+}
+.markdown-content h2 {
+  margin: 2rem 0 0.75rem;
+  color: var(--matrix-purple);
+  font-size: 1.2rem;
+  text-shadow: 0 0 10px rgba(255, 0, 255, 0.3);
+}
+.markdown-content h3 {
+  margin: 1.5rem 0 0.75rem;
+  color: var(--matrix-cyan);
+  font-size: 1.05rem;
+}
+.markdown-content p {
+  margin: 0 0 1rem;
+  line-height: 1.75;
+}
+.markdown-content strong { color: var(--matrix-green); }
+.markdown-content em { color: var(--matrix-cyan); }
+.markdown-content a {
+  color: var(--matrix-cyan);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.markdown-content a:hover { color: var(--matrix-green); }
+.markdown-content ul,
+.markdown-content ol {
+  margin: 0 0 1rem;
+  padding-left: 1.5rem;
+}
+.markdown-content ul { list-style: disc; }
+.markdown-content ol { list-style: decimal; }
+.markdown-content li { margin: 0.35rem 0; line-height: 1.7; }
+.markdown-content blockquote {
+  margin: 1rem 0 1.25rem;
+  padding: 0.75rem 1rem;
+  border-left: 3px solid var(--matrix-yellow);
+  background: rgba(255, 255, 0, 0.05);
+  color: var(--matrix-yellow);
+}
+.markdown-content blockquote p { color: var(--matrix-yellow); }
+.markdown-content pre {
+  margin: 1rem 0 1.25rem;
+  padding: 1rem;
+  overflow-x: auto;
+  border: 1px solid rgba(0, 255, 65, 0.35);
+  background: rgba(0, 0, 0, 0.65);
+  color: var(--matrix-green);
+}
+.markdown-content code {
+  padding: 0.15rem 0.35rem;
+  border-radius: 2px;
+  background: rgba(0, 255, 255, 0.06);
+  color: var(--matrix-cyan);
+  font-family: inherit;
+}
+.markdown-content pre code {
+  padding: 0;
+  background: transparent;
+  color: var(--matrix-green);
+}
+.markdown-content hr {
+  margin: 1.5rem 0;
+  border: 0;
+  border-top: 1px solid rgba(0, 255, 65, 0.3);
+}
