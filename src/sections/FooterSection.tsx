@@ -103,6 +103,14 @@ const FooterSection = () => {
           </div>
 
           <div className="flex items-center gap-6">
+            <span
+              data-visit-counter=""
+              aria-live="polite"
+              className="text-[#00ff41]/60 text-xs font-mono"
+              title="Contador global de visitas"
+            >
+              — VISITS
+            </span>
             <span className="text-[#00ff41]/40 text-xs font-mono">
               ENCRYPTED_CONNECTION
             </span>
