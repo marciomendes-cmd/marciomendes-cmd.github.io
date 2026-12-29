@@ -140,7 +140,7 @@ const HeroSection = () => {
             >
               <span className="text-2xl group-hover:animate-bounce">📄</span>
               <span>DOWNLOAD CV (PDF)</span>
-              <span className="text-sm opacity-60">[2.4 MB]</span>
+              <span className="text-sm opacity-60">[107 KB]</span>
               <span className="absolute inset-0 border-2 border-[#ffff00] opacity-0 group-hover:opacity-50
                              group-hover:scale-110 transition-all duration-300"></span>
             </a>
