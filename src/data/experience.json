@@ -1,12 +1,41 @@
 {
   "entries": [
     {
+      "id": 5,
+      "title": "Principal Security Consultant & Independent Researcher",
+      "company": "Overtech Security",
+      "location": "São Paulo, Brazil (Remote)",
+      "period": "12/2025 – Present",
+      "type": "current",
+      "responsibilities": [
+        "Analyzed and prioritized vulnerabilities using threat context (EPSS, CISA KEV, SSVC) and real exploitability, participating in HackerOne and HackenProof bug bounty programs with validated and rewarded vulnerabilities.",
+        "Quantified risk with FAIR™ to translate technical telemetry into measurable financial exposure and executive dashboards for B2B clients.",
+        "Conducted security research with responsible disclosure, including CVE submissions and authored contributions accepted in an official detection repository."
+      ],
+      "achievements": [
+        "Validated and rewarded vulnerabilities through HackerOne and HackenProof bug bounty programs.",
+        "Submitted a CVE and authored detection contribution accepted in an official repository.",
+        "Translated technical telemetry into measurable financial exposure and executive B2B dashboards using FAIR™."
+      ],
+      "technologies": [
+        "EPSS",
+        "CISA KEV",
+        "SSVC",
+        "FAIR™",
+        "Bug Bounty",
+        "HackerOne",
+        "HackenProof",
+        "CVE",
+        "Responsible Disclosure"
+      ]
+    },
+    {
       "id": 1,
       "title": "Senior Cybersecurity Consultant | Specialist Vulnerability Management | Risk Intel",
       "company": "ISH Tecnologia",
       "location": "São Paulo, Brazil",
       "period": "12/2023 – 12/2025",
-      "type": "current",
+      "type": "previous",
       "responsibilities": [
         "Hands-on enterprise vulnerability management using Qualys VMDR and Tenable.io platforms",
         "Performed risk-based triage combining CVSS scores, asset criticality and threat intelligence",

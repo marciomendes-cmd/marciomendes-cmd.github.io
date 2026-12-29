@@ -5,8 +5,8 @@
   "location": "São Paulo, Brazil",
   "linkedinUrl": "https://www.linkedin.com/in/this-marcio-qualys-vmdr/",
   "linkedinHandle": "/in/this-marcio-qualys-vmdr/",
-  "cvPath": "/cv-marcio-mendes.pdf",
-  "cvDownloadName": "Marcio_Mendes_Vulnerability_Management_Analyst.pdf",
+  "cvPath": "/MARCIO_MENDES_CV_GV-GVC.pdf",
+  "cvDownloadName": "MARCIO_MENDES_CV_GV-GVC.pdf",
   "statusMessage": "Remote Ready | Available for opportunities",
   "terminalCommands": {
     "help": {
@@ -61,7 +61,7 @@
         "║  💬 WhatsApp:  +55 13 98140337                               ║",
         "║  📍 Location:  São Paulo, Brazil                             ║",
         "║  💼 LinkedIn:  linkedin.com/in/this-marcio-qualys-vmdr/      ║",
-        "║  📄 CV:        Download at /cv-marcio-mendes.pdf             ║",
+        "║  📄 CV:        Download at /MARCIO_MENDES_CV_GV-GVC.pdf      ║",
         "║  🌐 Status:    Remote Ready | Available for opportunities    ║",
         "╚══════════════════════════════════════════════════════════════╝"
       ],
@@ -92,8 +92,12 @@
       "output": [
         ">>> LOADING CAREER LOG...",
         "",
-        "[CURRENT] ISH Tecnologia (12/2023 - 12/2025)",
-        "  → Vulnerability Management Analyst",
+        "[CURRENT] Overtech Security (12/2025 - Present)",
+        "  → Principal Security Consultant & Independent Researcher",
+        "  → Vulnerability Risk, FAIR, Bug Bounty & Security Research",
+        "",
+        "[PREVIOUS] ISH Tecnologia (12/2023 - 12/2025)",
+        "  → Senior Cybersecurity Consultant",
         "  → Qualys VMDR & Tenable.io specialist",
         "",
         "[PREVIOUS] Metamorfose 9 (08/2018 - 12/2023)",
@@ -156,14 +160,14 @@
       "output": [
         ">>> INITIATING DOWNLOAD...",
         "",
-        "📄 Marcio_Mendes_Vulnerability_Management_Analyst.pdf",
+        "📄 MARCIO_MENDES_CV_GV-GVC.pdf",
         "",
-        ">>> File: cv-marcio-mendes.pdf",
-        ">>> Size: ~2.4 MB",
+        ">>> File: MARCIO_MENDES_CV_GV-GVC.pdf",
+        ">>> Size: ~107 KB",
         ">>> Format: PDF",
         "",
         ">>> Click the DOWNLOAD CV button below or visit:",
-        ">>> /cv-marcio-mendes.pdf"
+        ">>> /MARCIO_MENDES_CV_GV-GVC.pdf"
       ],
       "type": "info"
     },
